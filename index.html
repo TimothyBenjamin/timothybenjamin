@@ -1,14 +1,11 @@
-html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gromáda</title>
   <style>
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
     body {
       font-family: Georgia, serif;
       line-height: 1.6;
@@ -20,7 +17,7 @@ html
     }
     header {
       text-align: center;
-      padding-bottom: 20px;
+      padding-bottom: 15px;
       border-bottom: 2px solid #8c6d46;
     }
     nav {
@@ -33,34 +30,23 @@ html
     nav a {
       color: #f4f1ea;
       text-decoration: none;
-      margin: 0 12px;
+      margin: 0 15px;
       font-weight: bold;
       font-family: sans-serif;
-      font-size: 0.95em;
     }
     nav a:hover {
       color: #d4af37;
       text-decoration: underline;
     }
     section {
-      padding: 30px 0;
+      padding: 25px 0;
       border-bottom: 1px solid #d1c7b7;
     }
-    h1, h2 {
-      color: #2e3b2b;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 15px;
-    }
-    th, td {
-      border: 1px solid #b8ab96;
-      padding: 10px;
-      text-align: left;
-    }
-    th {
-      background-color: #e3dccf;
+    h1, h2 { color: #2e3b2b; }
+    .columns {
+      columns: 2;
+      -webkit-columns: 2;
+      -moz-columns: 2;
     }
   </style>
 </head>
@@ -72,13 +58,13 @@ html
   </header>
 
   <nav>
-    <a href="#about">Svét</a>
-    <a href="#pantheon">Bógi</a>
-    <a href="#wheel">Volšébstvo</a>
-    <a href="#symbols">Suščestvá</a>
+    <a href="#svet">Svét</a>
+    <a href="#bogi">Bógi</a>
+    <a href="#volsebstvo">Volšébstvo</a>
+    <a href="#suscestva">Suščestvá</a>
   </nav>
 
-  <section id="Svét">
+  <section id="svet">
     <h2>Svét</h2>
     <p>Véčnoje móre smérti.
 Zlatoserébrjanoje jajcó.
@@ -87,80 +73,45 @@ Véčnoje drévo žízni: - Vétvi - Írij: - Buján - Alatýr: Gagána, Garafé
                      - Kórni - Náv: - Kalína, Smoródina.</p>
   </section>
 
-  <section id="bógi">
+  <section id="bogi">
     <h2>Bógi</h2>
-    <p>:</p>
-    <table>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Ród</strong></td>
-        </tr>
-        <tr>
-          <td><strong>Rožanícy</strong></td>
-        </tr>
-        <tr>
-          <td><strong>Perún</strong></td>
-        </tr>
-        <tr>
-          <td><strong>Mókoš</strong></td>
-        </tr>
-        <tr>
-          <td><strong>Véles</strong></td>
-        </tr>
-        <tr>
-          <td><strong>Svaróg</strong></td>
-        <tr>
-          <td><strong>Dažbóg</strong></td>
-        <tr>
-          <td><strong>Chórs</strong></td>
-        <tr>
-          <td><strong>Pogóda</strong></td>
-        <tr>
-          <td><strong>Stribóg</strong></td>
-        <tr>
-          <td><strong>Dodóla</strong></td>
-        <tr>
-          <td><strong>Simárgl</strong></td>
-        <tr>
-          <td><strong>Dévana</strong></td>
-        <tr>
-          <td><strong>Morjána</strong></td>
-        <tr>
-          <td><strong>Jarílo</strong></td>
-        <tr>
-          <td><strong>Maréna</strong></td>
-        <tr>
-          <td><strong>Láda</strong></td>
-        <tr>
-          <td><strong>Léľ i Póleľ</strong></td>
-        <tr>
-          <td><strong>Karná i Žljá</strong></td>
-        <tr>
-          <td><strong>Utrenníca</strong></td>
-        <tr>
-          <td><strong>Večérnica</strong></td>
-        <tr>
-          <td><strong>Zarjá</strong></td>
-        </tr>
-      </tbody>
-    </table>
+    <ul class="columns">
+      <li><strong>Ród</strong></li>
+      <li><strong>Rožanícy</strong></li>
+      <li><strong>Perún</strong></li>
+      <li><strong>Mókoš</strong></li>
+      <li><strong>Véles</strong></li>
+      <li><strong>Svaróg</strong></li>
+      <li><strong>Dažbóg</strong></li>
+      <li><strong>Chórs</strong></li>
+      <li><strong>Pogóda</strong></li>
+      <li><strong>Stribóg</strong></li>
+      <li><strong>Dodóla</strong></li>
+      <li><strong>Simárgl</strong></li>
+      <li><strong>Dévana</strong></li>
+      <li><strong>Morjána</strong></li>
+      <li><strong>Jarílo</strong></li>
+      <li><strong>Maréna</strong></li>
+      <li><strong>Láda</strong></li>
+      <li><strong>Léľ i Póleľ</strong></li>
+      <li><strong>Karná i Žljá</strong></li>
+      <li><strong>Utrenníca</strong></li>
+      <li><strong>Večérnica</strong></li>
+      <li><strong>Zarjá</strong></li>
+    </ul>
   </section>
 
-  <section id="volšébstvo">
+  <section id="volsebstvo">
     <h2>Volšébstvo</h2>
     <p>Volšébniki: Vólchv, Žréc, Koldún(Koldúňja), Veďmák(Véďma), Zdúchač, Krsník.
 Volšébnyje slová: Nágovor, Zágovor, Koščún, Gadánije, Rjažénije, Zaklíčka, Trízna, Výtije, Privorót, Otvorót.
 Volšébnyje véšči: Rušník, Oberég, Rózga, Náuz.
 Volšébnyje mestá: Lýsaja gorá.</p>
-    </ul>
   </section>
 
-  <section id="suščestvá">
+  <section id="suscestva">
     <h2>Suščestvá</h2>
-    <p>:</p>
-    <ul>
+    <ul class="columns">
       <li><strong>Doljá</strong></li>
       <li><strong>Lícho</strong></li>
       <li><strong>Lichorádka</strong></li>
