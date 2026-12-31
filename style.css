@@ -128,18 +128,28 @@ section {
 
 .lang-switch {
   display: flex;
-  justify-content: center; /* Centers SK | EN | RU in the middle */
+  justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 12px;
   width: 100%;
-  padding: 10px 0;
+  padding: 8px 0;
+  margin-bottom: 15px;
+  font-family: sans-serif;
+  font-size: 0.9em;
 }
 
 .lang-switch a {
+  color: #ffffff;
   text-decoration: none;
+  font-weight: bold;
+}
+
+.lang-switch a:hover {
+  color: #ca0c0b;
+  text-decoration: underline;
 }
 
 .lang-switch a.active {
-  font-weight: bold;
+  color: #ca0c0b;
   text-decoration: underline;
 }
