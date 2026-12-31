@@ -1,9 +1,133 @@
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('background.jpg');
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+  /* Background color fallback + darkened background photo */
+  background-color: #ca0c0b;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('YOUR-PHOTO.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+
   color: #ffffff;
-  margin: 0;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #000000;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #000000;
+  padding: 12px;
+  text-align: center;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+nav a:hover {
+  color: #ca0c0b;
+  text-decoration: underline;
+}
+
+/* Index Page Sections & Columns */
+section {
+  padding: 25px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.columns {
+  columns: 2;
+  -webkit-columns: 2;
+  -moz-columns: 2;
+}
+
+/* Deity Cards on bogi.html */
+.deity-card {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.55); /* Semi-transparent dark box so text is easy to read over the background photo */
+  border-radius: 8px;
+}
+
+.deity-card img {
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid #000000;
+  cursor: zoom-in;
+}
+
+.deity-card figcaption {
+  font-size: 1.1em;
+  color: #ffffff;
+  margin-top: 5px;
+}
+
+/* Lightbox Popup */
+#lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+}
+
+#lightbox-img {
+  max-width: 90vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1.5px solid #000000;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+#lightbox-caption {
+  color: #ffffff;
+  font-size: 1.5em;
+  margin-top: 15px;
+  text-align: center;
 }
