@@ -65,7 +65,7 @@ section {
   text-align: center;
   margin-bottom: 40px;
   padding: 20px;
-  background-color: rgba(0, 0, 0, 0.55); /* Semi-transparent dark box so text is easy to read over the background photo */
+  background-color: rgba(0, 0, 0, 0.55);
   border-radius: 8px;
 }
 
