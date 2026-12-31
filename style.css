@@ -127,8 +127,16 @@ section {
 }
 
 .lang-switch {
-  margin-left: 20px;
-  font-size: 0.9em;
+  display: flex;
+  justify-content: center; /* Centers SK | EN | RU in the middle */
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 0;
+}
+
+.lang-switch a {
+  text-decoration: none;
 }
 
 .lang-switch a.active {
