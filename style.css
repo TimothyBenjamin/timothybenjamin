@@ -1,3 +1,34 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+
+  background-color: #ca0c0b;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('pozadie.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #ffffff;
+}
+
+header {
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #000000;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+}
+
 nav {
   position: sticky;
   top: 10px;
@@ -11,7 +42,20 @@ nav {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
 }
 
-section.home-section {
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  font-family: sans-serif;
+}
+
+nav a:hover {
+  color: #ca0c0b;
+  text-decoration: underline;
+}
+
+section {
   background-color: rgba(0, 0, 0, 0.65);
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-top: 3px solid #ca0c0b;
@@ -21,7 +65,7 @@ section.home-section {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
 }
 
-section.home-section h2 {
+section h2 {
   margin-top: 0;
   padding-bottom: 10px;
   border-bottom: 1px solid rgba(202, 12, 11, 0.6);
@@ -91,4 +135,97 @@ section.home-section h2 {
 .columns li:hover {
   background-color: rgba(202, 12, 11, 0.25);
   border-color: #ca0c0b;
+}
+
+.deity-card {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 8px;
+}
+
+.deity-card img {
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid #000000;
+  cursor: zoom-in;
+}
+
+.deity-card figcaption {
+  font-size: 1.1em;
+  color: #ffffff;
+  margin-top: 5px;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+}
+
+#lightbox-img {
+  max-width: 90vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1.5px solid #000000;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+#lightbox-caption {
+  color: #ffffff;
+  font-size: 1.5em;
+  margin-top: 15px;
+  text-align: center;
+}
+
+.lang-switch {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 0;
+  margin-bottom: 15px;
+  font-family: sans-serif;
+  font-size: 0.9em;
+}
+
+.lang-switch a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.lang-switch a:hover {
+  color: #ca0c0b;
+  text-decoration: underline;
+}
+
+.lang-switch a.active {
+  color: #ca0c0b;
+  text-decoration: underline;
 }
