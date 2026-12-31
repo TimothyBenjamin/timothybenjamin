@@ -9,9 +9,8 @@ body {
   margin: 0 auto;
   padding: 20px;
 
-  /* Background color fallback + darkened background photo */
   background-color: #ca0c0b;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('YOUR-PHOTO.jpg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('background.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -20,7 +19,6 @@ body {
   color: #ffffff;
 }
 
-/* Header */
 header {
   text-align: center;
   padding-bottom: 15px;
@@ -31,7 +29,6 @@ h1, h2, h3 {
   color: #ffffff;
 }
 
-/* Navigation Bar */
 nav {
   background-color: #000000;
   padding: 12px;
@@ -53,7 +50,6 @@ nav a:hover {
   text-decoration: underline;
 }
 
-/* Index Page Sections & Columns */
 section {
   padding: 25px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
@@ -65,7 +61,6 @@ section {
   -moz-columns: 2;
 }
 
-/* Deity Cards on bogi.html */
 .deity-card {
   text-align: center;
   margin-bottom: 40px;
@@ -87,7 +82,6 @@ section {
   margin-top: 5px;
 }
 
-/* Lightbox Popup */
 #lightbox {
   display: none;
   position: fixed;
