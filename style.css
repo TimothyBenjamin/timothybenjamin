@@ -125,3 +125,13 @@ section {
   margin-top: 15px;
   text-align: center;
 }
+
+.lang-switch {
+  margin-left: 20px;
+  font-size: 0.9em;
+}
+
+.lang-switch a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
